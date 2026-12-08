@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende Web Básico - HTML, CSS y JS</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR (Barra de navegacion) -->
+    <nav class="navbar">
+        <div class="logo">WebBasico</div>
+        <ul class="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#lenguajes">Lenguajes</a></li>
+            <li><a href="#html-extra">Tablas y Listas</a></li>
+            <li><a href="#css-extra">Modelo de Caja</a></li>
+            <li><a href="#practica">Practica JS</a></li>
+            <li><a href="#quiz">Examen (9 Preguntas)</a></li>
+        </ul>
+    </nav>
+
+    <!-- 2. CARRUSEL DE IMAGENES -->
+    <header id="inicio" class="seccion-carrusel">
+        <div class="carrusel-caja">
+            <img id="imagenCarrusel" src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=800" alt="Codigo en pantalla">
+            <div class="texto-carrusel">
+                <h2 id="tituloCarrusel">1. HTML: La Estructura</h2>
+                <p id="descCarrusel">Es el esqueleto de la pagina web. Define textos, imagenes y enlaces.</p>
+            </div>
+            <div class="botones-carrusel">
+                <button id="btnAnterior">Anterior</button>
+                <button id="btnSiguiente">Siguiente</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- 3. TARJETAS DE CONCEPTOS -->
+        <section id="lenguajes" class="seccion">
+            <h2 class="titulo-seccion">¿Cómo funciona una página web?</h2>
+            <p class="subtitulo">Pasa el mouse por encima de cada tarjeta para ver el efecto.</p>
+            
+            <div class="fila-tarjetas">
+                <!-- Tarjeta HTML -->
+                <div class="tarjeta borde-html">
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="Logo HTML" class="icono">
+                    <h3>HTML5</h3>
+                    <p>Significa <b>HyperText Markup Language</b>. Usa etiquetas como <code>&lt;h1&gt;</code>, <code>&lt;p&gt;</code> y <code>&lt;div&gt;</code> para organizar el contenido.</p>
+                </div>
+
+                <!-- Tarjeta CSS -->
+                <div class="tarjeta borde-css">
+                    <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="Logo CSS" class="icono">
+                    <h3>CSS3</h3>
+                    <p>Significa <b>Cascading Style Sheets</b>. Sirve para dar colores, tamaños, margenes y acomodar los elementos en pantalla.</p>
+                </div>
+
+                <!-- Tarjeta JS -->
+                <div class="tarjeta borde-js">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="Logo JS" class="icono">
+                    <h3>JavaScript</h3>
+                    <p>Es el lenguaje de programacion. Permite que la pagina reaccione cuando haces clic, escribes o mueves el mouse.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. HTML: LISTAS Y TABLAS -->
+        <section id="html-extra" class="seccion">
+            <h2 class="titulo-seccion">HTML Básico: Listas y Tablas</h2>
+            <p class="subtitulo">Dos formas muy usadas para ordenar informacion en una pagina.</p>
+
+            <div class="fila-doble">
+                <div class="caja-blanca">
+                    <h3>Tipos de Listas</h3>
+                    <p><b>Lista con viñetas (ul):</b></p>
+                    <ul>
+                        <li>Etiqueta <code>&lt;h1&gt;</code> para titulos</li>
+                        <li>Etiqueta <code>&lt;p&gt;</code> para parrafos</li>
+                        <li>Etiqueta <code>&lt;img&gt;</code> para fotos</li>
+                    </ul>
+
+                    <p><b>Lista numerada (ol):</b></p>
+                    <ol>
+                        <li>Crear el archivo index.html</li>
+                        <li>Conectar el archivo estilos.css</li>
+                        <li>Agregar logica con script.js</li>
+                    </ol>
+                </div>
+
+                <div class="caja-blanca">
+                    <h3>Tabla de Etiquetas (table)</h3>
+                    <table class="tabla-basica">
+                        <tr>
+                            <th>Etiqueta</th>
+                            <th>¿Para qué sirve?</th>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;a&gt;</code></td>
+                            <td>Crear enlaces a otras paginas</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;div&gt;</code></td>
+                            <td>Agrupar elementos en bloques</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;button&gt;</code></td>
+                            <td>Crear botones clicables</td>
+                        </tr>
+                        <tr>
+                            <td><code>&lt;input&gt;</code></td>
+                            <td>Pedir datos al usuario</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CSS: MODELO DE CAJA Y ANIMACIONES -->
+        <section id="css-extra" class="seccion">
+            <h2 class="titulo-seccion">CSS Básico: Modelo de Caja y Animaciones</h2>
+            <p class="subtitulo">Todo en CSS es una caja con margen exterior, borde y relleno interior.</p>
+
+            <div class="ejemplo-margin">
+                <span class="etiqueta-caja">MARGIN (Espacio por fuera - 20px)</span>
+                <div class="ejemplo-border">
+                    <span class="etiqueta-caja">BORDER (Borde visible - 5px)</span>
+                    <div class="ejemplo-padding">
+                        <span class="etiqueta-caja">PADDING (Espacio por dentro - 25px)</span>
+                        <div class="ejemplo-contenido">
+                            CONTENIDO (Texto o Imagen)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="subtitulo" style="margin-top: 35px;">Animaciones con CSS (transition y @keyframes)</h3>
+            <div class="caja-animaciones">
+                <div class="cuadro anim-crecer">Pasa el mouse (Escala)</div>
+                <div class="cuadro anim-girar">Pasa el mouse (Giro)</div>
+                <div class="cuadro anim-latido">Movimiento automatico</div>
+            </div>
+        </section>
+
+        <!-- 6. LABORATORIO INTERACTIVO DE JAVASCRIPT -->
+        <section id="practica" class="seccion">
+            <h2 class="titulo-seccion">Laboratorio de JavaScript en vivo</h2>
+            
+            <div class="caja-experimento">
+                <h3>1. Manipular el DOM (Cambiar color y visibilidad)</h3>
+                <div id="cajaMuestra" class="caja-color">¡Hola! Soy una caja controlada por JS</div>
+                <div class="grupo-botones">
+                    <button id="btnAzul">Pintar Azul</button>
+                    <button id="btnVerde">Pintar Verde</button>
+                    <button id="btnOcultar">Ocultar / Mostrar</button>
+                </div>
+            </div>
+
+            <div class="fila-doble">
+                <div class="caja-experimento">
+                    <h3>2. Variables y Contador de Clics</h3>
+                    <p>Haz clic para sumar puntos usando una variable:</p>
+                    <p class="numero-grande">Clics: <span id="textoContador">0</span></p>
+                    <button id="btnSumar">+ Sumar 1</button>
+                    <button id="btnReiniciar" class="btn-rojo">Reiniciar</button>
+                </div>
+
+                <div class="caja-experimento">
+                    <h3>3. Evento de Teclado (tiempo real)</h3>
+                    <p>Escribe algo abajo y mira como JS lo copia al instante:</p>
+                    <input type="text" id="inputEspejo" placeholder="Escribe aqui...">
+                    <p>Texto escrito: <b id="textoEspejo">...</b></p>
+                    <p>Cantidad de letras: <span id="cantidadLetras">0</span></p>
+                </div>
+            </div>
+
+            <div class="caja-experimento">
+                <h3>4. Crear elementos HTML nuevos (Lista de Apuntes)</h3>
+                <input type="text" id="inputTema" placeholder="Escribe un concepto (ej. Etiqueta img)">
+                <textarea id="inputDescripcion" rows="2" placeholder="Escribe para que sirve..."></textarea>
+                <button id="btnAgregar" class="btn-principal">Agregar Tarjeta</button>
+
+                <div id="contenedorNotas" class="lista-notas">
+                    <div class="nota-item">
+                        <h4>Ejemplo: Etiqueta &lt;a&gt;</h4>
+                        <p>Se usa para crear enlaces hacia otras paginas usando el atributo href.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. AUTOEVALUACION AMPLIADA (9 PREGUNTAS) -->
+        <section id="quiz" class="seccion">
+            <h2 class="titulo-seccion">Examen Rápido de Repaso (9 Preguntas)</h2>
+            <p class="subtitulo">Pon a prueba tus conocimientos de HTML, CSS y JavaScript antes del examen real.</p>
+
+            <div class="caja-experimento">
+                <!-- Aqui JavaScript dibujara las 9 preguntas automaticamente -->
+                <div id="contenedorPreguntas"></div>
+
+                <div style="margin-top: 20px;">
+                    <button id="btnCalificar" class="btn-principal">Calificar Examen</button>
+                    <button id="btnLimpiarQuiz" class="btn-rojo">Reiniciar Examen</button>
+                </div>
+
+                <div id="resultadoFinal" class="caja-resultado"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Guia Interactiva de Desarrollo Web - Proyecto de Estudio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
